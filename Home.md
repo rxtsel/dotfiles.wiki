@@ -2,6 +2,8 @@
 
 ### Gallery my tiling window manager...
 
+Note: Todos los comandos acontinución son necesarios para mi setup, ¡ALGUNOS COMANDOS SÓLO FUNCIONAN UNA VEZ INICIADO EL GESTOR DE VENTANA!
+
 # [Bspwm](https://github.com/rxtsel/Dotfiles/wiki/Bspwm)
 ![image](https://user-images.githubusercontent.com/85462420/158041264-df60aa28-7a8f-4941-a195-c557fd5188c1.png)
 ![image](https://user-images.githubusercontent.com/85462420/158042827-104c7504-dac5-4b68-a4d1-949a77409007.png)
