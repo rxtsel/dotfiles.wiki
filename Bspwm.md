@@ -73,7 +73,17 @@ teclado que vienen por defecto. Luego podrás cambiarlos sin problema.
 
 Antes de hacer nada, si no tienes la distribución del teclado en inglés,
 deberías cambiarla usando *setxkbmap*. Abre una *terminal* con **mod + enter**, y
-cambia la distribución a español latino: ---------------
+cambia la distribución a español latino:
+```bash
+setxkbmap latam
+```
+
+Ten en cuenta que este cambio no es permanente, si reinicias el PC tendrás que
+esribir el comando anterior de nuevo. Para que el cambio sea parmanente abre una consola con **mod + enter** y escribe el siguiente comando:
+```bash
+nvim .xprofile
+```
+- Escribe el siguiente comando: **setxkbmap latam** y guarda los cambios. Ya deberías tener permanentemente el teclado en latino.
 
 Véase mis configuraciones de bspwmrc [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/bspwm/bspwmrc) y mis mapeos [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/sxhkd/sxhkdrc).
 
