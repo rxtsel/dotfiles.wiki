@@ -44,7 +44,38 @@ cd ~/.config/sxhkd/
 #Una vez ubicados en sxhkd copiamos las teclas por default
 cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/
 ```
-y listo. Apartir de aquí ya lo podremos personalizar a nustro gusto. Véase mis configuraciones de bspwmrc [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/bspwm/bspwmrc) y mis mapeos [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/sxhkd/sxhkdrc).
+y listo. Apartir de aquí ya lo podremos personalizar a nuestro gusto.
+
+Vamos a reiniciar e iniciar bspwm:
+```bash
+reboot
+```
+Una vez reiniciado, nos logueamos, luego ejecutamos el siguiente comando:
+```bash
+startx
+```
+Listo estamos dentro de bspwm.
+
+# Configuración básica de Bspwm
+
+Ahora que estás dentro de bspwm, deberías conocer algunos de los atajos de
+teclado que vienen por defecto. Luego podrás cambiarlos sin problema.
+
+| Atajo                | Acción                              |
+| -------------------- | ----------------------------------- |
+| **mod + enter**      | abrir terminal                         |
+| **mod + k**          | ventana siguiente                   |
+| **mod + j**          | ventana anterior                    |
+| **mod + w**          | cerrar ventana                      |
+| **mod + [12345678]** | ir al espacio de trabajo [12345678] |
+| **mod + alt + r**   | reiniciar bspwm                     |
+| **mod + alt + q**   | cerrar sesión                       |
+
+Antes de hacer nada, si no tienes la distribución del teclado en inglés,
+deberías cambiarla usando *setxkbmap*. Abre una *terminal* con **mod + enter**, y
+cambia la distribución a español latino: ---------------
+
+Véase mis configuraciones de bspwmrc [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/bspwm/bspwmrc) y mis mapeos [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/sxhkd/sxhkdrc).
 
 # Requirements
 En mis configs de bspwm y sxhkd tengo mapeado las teclas para controlar el brillo y el volumen, si no quieres ningun error primero instala esto:
@@ -94,22 +125,3 @@ sudo pacman -S pulseaudio pavucontrol pamixer brightnessctl
 | **[rofi](https://wiki.archlinux.org/index.php/Rofi)**                 | Menú y navegación                  |
 | **[redshift](https://wiki.archlinux.org/index.php/Redshift)**         | Cuida tus ojos                     |
 | **[Thunderbird](https://wiki.archlinux.org/title/Thunderbird#Installation)**   | Para enviar y recibir correos      |
-
-# Configuración básica de Bspwm
-
-Ahora que estás dentro de bspwm, deberías conocer algunos de los atajos de
-teclado que vienen por defecto. Luego podrás cambiarlos sin problema.
-
-| Atajo                | Acción                              |
-| -------------------- | ----------------------------------- |
-| **mod + enter**      | abrir terminal                         |
-| **mod + k**          | ventana siguiente                   |
-| **mod + j**          | ventana anterior                    |
-| **mod + w**          | cerrar ventana                      |
-| **mod + [12345678]** | ir al espacio de trabajo [12345678] |
-| **mod + alt + r**   | reiniciar bspwm                     |
-| **mod + alt + q**   | cerrar sesión                       |
-
-Antes de hacer nada, si no tienes la distribución del teclado en inglés,
-deberías cambiarla usando *setxkbmap*. Abre una *terminal* con **mod + enter**, y
-cambia la distribución a español latino:
