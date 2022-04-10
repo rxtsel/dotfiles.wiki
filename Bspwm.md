@@ -18,6 +18,7 @@ cd /home/rxtsel/
 ```
 una vez en /home/rxtsel, escribimos:
 ```bash
+cp /etc/X11/xinit/xinitrc ~/.xinitrc
 nvim .xinitrc
 ```
 Dentro del archivo .xinitrc pondremos esto:
