@@ -2,6 +2,10 @@
 Primero nos logeamos, una vez logueados, ejecutamos los siguientes comandos:
 
 ```bash
+sudo pacman -S xorg xorg-server xorg-xinit alacritty
+```
+
+```bash
 sudo pacman -S bspwm sxhkd
 ```
 Instalar una terminal:
