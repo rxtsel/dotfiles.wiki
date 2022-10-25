@@ -2,7 +2,7 @@
 Primero nos logeamos, una vez logueados, ejecutamos los siguientes comandos:
 
 ```bash
-sudo pacman -S bspwm
+sudo pacman -S bspwm sxhkd
 ```
 Instalar una terminal:
 ```bash
