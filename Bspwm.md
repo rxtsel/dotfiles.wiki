@@ -88,7 +88,7 @@ esribir el comando anterior de nuevo. Para que el cambio sea parmanente abre una
 ```bash
 nvim .xinitrc
 ```
-- Escribe el siguiente comando: **setxkbmap latam** y guarda los cambios. Ya deberías tener permanentemente el teclado en latino.
+- Inserta una nueva linea antes de la linea bspwm y escribe: **setxkbmap latam** y guarda los cambios. Ya deberías tener permanentemente el teclado en latino.
 
 Véase mis configuraciones de bspwmrc [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/bspwm/bspwmrc) y mis mapeos [aquí](https://github.com/rxtsel/Dotfiles/blob/main/.config/sxhkd/sxhkdrc).
 
