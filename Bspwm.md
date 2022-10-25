@@ -86,7 +86,7 @@ setxkbmap latam
 Ten en cuenta que este cambio no es permanente, si reinicias el PC tendrás que
 esribir el comando anterior de nuevo. Para que el cambio sea parmanente abre una consola con **mod + enter** y escribe el siguiente comando:
 ```bash
-nvim .xprofile
+nvim .xinitrc
 ```
 - Escribe el siguiente comando: **setxkbmap latam** y guarda los cambios. Ya deberías tener permanentemente el teclado en latino.
 
